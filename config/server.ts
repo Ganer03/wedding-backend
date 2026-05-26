@@ -7,6 +7,6 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Server =>
   url: env('PUBLIC_URL', 'https://vanya-alya-wedding.ru'),
 
   app: {
-    keys: env.array('APP_KEYS'),
+    keys: env('APP_KEYS')?.split(',') || [],
   },
 });
