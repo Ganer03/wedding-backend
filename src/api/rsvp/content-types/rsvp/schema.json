@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "rsvps",
+  "info": {
+    "singularName": "rsvp",
+    "pluralName": "rsvps",
+    "displayName": "RSVP"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "text",
+      "required": true
+    },
+    "phone": {
+      "type": "string",
+      "required": true
+    },
+    "guests": {
+      "type": "integer",
+      "required": true
+    },
+    "attendance": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "yes",
+        "maybe",
+        "no"
+      ]
+    },
+    "notes": {
+      "type": "text"
+    },
+    "drinks": {
+      "type": "json"
+    }
+  }
+}
